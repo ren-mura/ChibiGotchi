@@ -24,7 +24,7 @@ Mascota pixel-art chibi animada en SVG + CSS puro para perfiles de GitHub, con *
 Si quieres incrustar directamente cualquiera de las variantes pregeneradas:
 
 ```html
-<img src="https://raw.githubusercontent.com/KamiKeys/ChibiGotchi/main/assets/pocket-happy-es.svg" alt="ChibiGotchi" />
+<img src="https://raw.githubusercontent.com/ren-mura/ChibiGotchi/main/assets/pocket-happy-es.svg" alt="ChibiGotchi" />
 ```
 
 Cambia `pocket` por `pager`, `cyberdeck` o `pixelos`, `happy` por `sleepy` o `angry`, y `es` por `en`.
@@ -51,4 +51,4 @@ Edita las frases en `locales/es.json` o `locales/en.json` (o añade un archivo n
 
 ## Licencia y autoría
 
-Distribuido bajo la [Licencia MIT](./LICENSE) — totalmente libre para la comunidad, manteniendo la mención de autoría a **Javier Amado ([@KamiKeys](https://github.com/KamiKeys))**.
+Distribuido bajo la [Licencia MIT](./LICENSE) — totalmente libre para la comunidad, manteniendo la mención de autoría a **Javier Amado ([@ren-mura](https://github.com/ren-mura))**.
